@@ -1,0 +1,9 @@
+La seguridad digital en entornos comunitarios y participativos es fundamental porque 
+los usuarios confían su información personal y su contenido a la plataforma de manera 
+voluntaria. Si un servidor es vulnerable o carece de controles adecuados, un atacante 
+podría comprometer bases de datos completas, exponiendo credenciales o suplantando 
+identidades dentro de la comunidad. Esto no solo destruiría la confianza colectiva en 
+la herramienta, sino que paralizaría la interacción social y el flujo de trabajo 
+colaborativo. Proteger estos servicios mediante encriptación, control estricto de 
+accesos y respaldos periódicos garantiza un espacio seguro que fomenta la libre 
+participación y resguarda la continuidad del conocimiento generado por el grupo.

@@ -1,0 +1,16 @@
+Información de los comandos ejecutados:
+
+1. 'uname -a': Muestra información detallada sobre el sistema operativo y el 
+núcleo (kernel) de Linux, incluyendo el nombre del host, la versión del kernel, la 
+arquitectura del procesador (ej. x86_64) y la fecha de compilación.
+
+2. 'whoami': Muestra el nombre exacto del usuario actual que ha iniciado sesión y 
+está ejecutando la terminal en este momento.
+
+¿Por qué es útil conocer esta información al administrar un servidor?
+Es fundamental porque permite al administrador saber con precisión sobre qué 
+arquitectura y versión del sistema está trabajando para poder instalar software 
+compatible o aplicar parches de seguridad correctos. Además, saber qué usuario se es 
+ayuda a verificar si se cuenta con los privilegios necesarios (como permisos de 
+superusuario o 'root') para modificar archivos críticos o realizar configuraciones 
+en el servidor.
